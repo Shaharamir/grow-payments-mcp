@@ -1,15 +1,17 @@
 ---
-title: "About Grow"
+title: "About Grow (formerly Meshulam)"
 slug: about-grow-products
 type: basic
 section: docs
 source_url: https://developers.grow.business/docs/about-grow-products
 ---
 
-# About Grow
+# About Grow (formerly Meshulam)
 
-At Grow develop tailor-made payment solutions for our customers, drawing from our extensive experience working with thousands of businesses across various industries. Our advanced and creative development capabilities ensure innovative and effective payment solutions.  
-Whether it's QR codes, billing systems, payment links, or any other cutting edge payment technology, we provide unique and precise solutions tailored to your needs.
+At Grow, we develop tailor-made payment solutions for our customers, drawing on our extensive experience working with thousands of businesses across various industries.   
+Our advanced and creative development capabilities ensure innovative and effective payment solutions.
+
+Whether it's QR codes, billing systems, payment links, or any other cutting-edge payment technology, we provide unique and precise solutions tailored to your needs.
 
 **Our Services**
 

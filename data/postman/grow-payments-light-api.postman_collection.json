@@ -366,6 +366,180 @@
       }
     },
     {
+      "name": "POST Request Example",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "multipart/form-data"
+          }
+        ],
+        "url": {
+          "raw": "https://sandbox.meshulam.co.il/api/light/server/1.0/approveTransaction-1",
+          "host": [
+            "https://sandbox.meshulam.co.il"
+          ],
+          "path": [
+            "api",
+            "light",
+            "server",
+            "1.0",
+            "approveTransaction-1"
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "pageCode",
+              "value": "38v28496fc91",
+              "type": "text",
+              "description": "Required field -Unique identifier refers to payment mathod"
+            },
+            {
+              "key": "transactionId",
+              "value": "10446",
+              "type": "text",
+              "description": "Required field - transaction identifier\n"
+            },
+            {
+              "key": "transactionToken",
+              "value": "15b8op468fa16m7d814d6bd326924968",
+              "type": "text",
+              "description": "Required field -transaction identifier\n"
+            },
+            {
+              "key": "transactionTypeId",
+              "value": "1",
+              "type": "text",
+              "description": "Required field - \nCredit card=1\nBit=6\nGoogle Pay=14\nApple Pay=13"
+            },
+            {
+              "key": "paymentType",
+              "value": "2",
+              "type": "text",
+              "description": "Required field - \n1-Direct Debit\n2-Regular\n4-Payments"
+            },
+            {
+              "key": "sum",
+              "value": "1",
+              "type": "text",
+              "description": "Required field - Sum from server notification\n\n"
+            },
+            {
+              "key": "firstPaymentSum",
+              "value": "0",
+              "type": "text",
+              "description": "Required field - The first payment to pay in a multiple payments transaction\n\n"
+            },
+            {
+              "key": "periodicalPaymentSum",
+              "value": "0",
+              "type": "text",
+              "description": "Required field - The amount of each payment after the first payment in a multiple payments transaction"
+            },
+            {
+              "key": "paymentsNum",
+              "value": "1",
+              "type": "text",
+              "description": "Required field -Current payment number\n"
+            },
+            {
+              "key": "allPaymentsNum",
+              "value": "1",
+              "type": "text",
+              "description": "Required field -Total number of payments to be made\n"
+            },
+            {
+              "key": "paymentDate",
+              "value": "01/12/20",
+              "type": "text",
+              "description": "Required field- Payment date\n"
+            },
+            {
+              "key": "asmachta",
+              "value": "987654",
+              "type": "text",
+              "description": "Required field -An approval from the credit card company for the payment\n"
+            },
+            {
+              "key": "description",
+              "value": "Course",
+              "type": "text",
+              "description": "Required field- Description of the product to be charged (will appear in the details of the transaction as well) Example: Payment for a monthly subscription."
+            },
+            {
+              "key": "fullName",
+              "value": "John Smith",
+              "type": "text",
+              "description": "Required field -Full name must consist of at least two names."
+            },
+            {
+              "key": "payerPhone",
+              "value": "0501234567",
+              "type": "text",
+              "description": "Required field -A valid israeli mobile phone numebr Example: 0500000000 "
+            },
+            {
+              "key": "payerEmail",
+              "value": "test@gmail.com",
+              "type": "text",
+              "description": "Required field -A valid email address"
+            },
+            {
+              "key": "cardSuffix",
+              "value": "1121",
+              "type": "text",
+              "description": "Required field -Last 4 credit card digits from server notification"
+            },
+            {
+              "key": "cardType",
+              "value": "Local",
+              "type": "text",
+              "description": "Required field -CardType from server notification\n"
+            },
+            {
+              "key": "cardTypeCode",
+              "value": "1",
+              "type": "text",
+              "description": "Required field -\n1-Local\n2-Foreign\n3-Fuel\n4-Debit\n5-Gift/Rechargeable"
+            },
+            {
+              "key": "cardBrand",
+              "value": "Visa",
+              "type": "text",
+              "description": "Required field -The card's brand from server notification\n\n"
+            },
+            {
+              "key": "cardBrandCode",
+              "value": "3",
+              "type": "text",
+              "description": "Required field -\nMastercard=2\nVisa=3\nIsracard=5\nDiners=8\nDiscover=7\n"
+            },
+            {
+              "key": "cardExp",
+              "value": "1023",
+              "type": "text",
+              "description": "Required field -Card expiration date from server notification"
+            },
+            {
+              "key": "processId",
+              "value": "5632",
+              "type": "text",
+              "description": "Required field -process identifier\n"
+            },
+            {
+              "key": "processToken",
+              "value": "p9d34ke5bf293desr87d50395893630u",
+              "type": "text",
+              "description": "Required field -process identifier\n"
+            }
+          ]
+        }
+      }
+    },
+    {
       "name": "POST Regular Payment SDK",
       "request": {
         "method": "POST",

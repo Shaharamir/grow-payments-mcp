@@ -15,13 +15,13 @@
  },
  {
   "slug": "about-grow-products",
-  "title": "About Grow",
+  "title": "About Grow (formerly Meshulam)",
   "section": "docs",
   "type": "basic",
   "group": "Guides",
   "url": "https://developers.grow.business/docs/about-grow-products",
   "path": "pages/docs/about-grow-products.md",
-  "description": "At Grow develop tailor-made payment solutions for our customers, drawing from our extensive experience working with thousands of businesses across various indus…",
+  "description": "At Grow, we develop tailor-made payment solutions for our customers, drawing on our extensive experience working with thousands of businesses across various ind…",
   "is_endpoint": false,
   "method": null,
   "api_path": null,
@@ -208,6 +208,20 @@
   "method": null,
   "api_path": null,
   "openapi": null
+ },
+ {
+  "slug": "post_api-light-server-1-0-approvetransaction-1-1",
+  "title": "Request Example",
+  "section": "reference",
+  "type": "endpoint",
+  "group": "API Endpoints",
+  "url": "https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1-1",
+  "path": "pages/reference/post_api-light-server-1-0-approvetransaction-1-1.md",
+  "description": "The ApproveTransaction call must be executed after each successful payment. It is the final step in the transaction flow and serves as confirmation that your system has received and acknowledged the transaction details. Note: The transaction will still be processed even if the ApproveTransaction request is not executed or fails.",
+  "is_endpoint": true,
+  "method": "POST",
+  "api_path": "/api/light/server/1.0/approveTransaction-1",
+  "openapi": "openapi/post_api-light-server-1-0-approvetransaction-1-1.json"
  },
  {
   "slug": "billing",
