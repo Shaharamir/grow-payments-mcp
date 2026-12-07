@@ -35,4 +35,4 @@ source_url: https://developers.grow.business/docs/3ds
 >
 > ● API Control: Through our API, businesses have the flexibility to control the activation or deactivation of the 3DS service based on their specific needs.
 
-For more detailed information and to explore the capabilities of 3DS through our API, please refer to our documentation [here](https://grow-il.readme.io/reference/3ds-1). Elevate your payment security and ensure a safer online transaction experience for your customers with 3D Secure.
+For more detailed information and to explore the capabilities of 3DS through our API, please refer to our documentation [here](https://developers.grow.business/reference/3ds-1). Elevate your payment security and ensure a safer online transaction experience for your customers with 3D Secure.

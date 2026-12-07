@@ -315,7 +315,7 @@
   "group": "API Reference — Concepts",
   "url": "https://developers.grow.business/reference/invoice-server-response",
   "path": "pages/reference/invoice-server-response.md",
-  "description": "When using the [createPaymentProcess](https://grow-il.readme.io/reference/postapi-light-server-1-0-createpaymentprocess) API, you can provide the optional param…",
+  "description": "When using the [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) API, you can provide the optional parameter invoiceNoti…",
   "is_endpoint": false,
   "method": null,
   "api_path": null,

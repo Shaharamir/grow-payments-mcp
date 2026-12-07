@@ -12,7 +12,9 @@ source_url: https://developers.grow.business/docs/light-api
 
 Grow's Light API is a powerful tool designed to bring efficiency and versatility to your transactional processes. It provides a range of functionalities that cater to various payment scenarios, offering a seamless integration experience for diverse business environments.
 
-**Key Features:**1. Regular Transactions:
+**Key Features:**
+
+1. Regular Transactions:
 
 - Enable smooth and standard transactions, ensuring a hassle-free payment experience.
 
@@ -49,4 +51,4 @@ Grow's Light API is a powerful tool designed to bring efficiency and versatility
 
 **Seamless Integration, Diverse Applications:&#xA;**Whether you operate an online store, manage content through various systems, or run native applications, the Light API seamlessly adapts to your needs. Explore the possibilities and integrate Grow's Light API for a robust and efficient payment solution tailored to your business.
 
-For detailed API reference documentation, [click here.](https://grow-il.readme.io/reference/introduction)
+For detailed API reference documentation, [click here.](https://developers.grow.business/reference/introduction)

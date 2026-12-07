@@ -17,7 +17,7 @@ Businesses can reduce manual entry at the counter and keep the payment amount, o
 
 Unlike standard online payment flows, this setup focuses on in-person card-present payments, including credit card tap payments and digital wallets.
 
-The transaction is sent by calling [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess) and passing a dedicated pageCode together with the deviceKey of the device that should receive the transaction.
+The transaction is sent by calling [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) and passing a dedicated pageCode together with the deviceKey of the device that should receive the transaction.
 
 After the call, a url is returned.  
 Opening this url sends the transaction to the target device so the payment can continue there.
@@ -69,7 +69,7 @@ This step must be completed **before** opening the link.
 
 ### 2. Send the createPaymentProcess Request
 
-Send a [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess) request with:
+Send a [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) request with:
 
 - A dedicated pageCode
 - The deviceKey of the selected target device
@@ -85,11 +85,11 @@ Once the transaction has been sent to the device, the payment can be completed d
 
 ### 5. Receive the Server Update
 
-At the end of the process, a [server update](https://grow-il.readme.io/reference/server-response) will be sent to confirm that the transaction has been completed.
+At the end of the process, a [server update](https://developers.grow.business/reference/server-response) will be sent to confirm that the transaction has been completed.
 
 ### 6. Call Approve
 
-After receiving the server update, call [Approve](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-4) to confirm that the update was received.
+After receiving the server update, call [Approve](https://developers.grow.business/reference/approve-transaction-4) to confirm that the update was received.
 
 Important Notes
 

@@ -84,4 +84,4 @@ Server url for testing : )[[https://sandbox.meshulam.co.il/api/light/server/1.0/
 
   
 
-For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://grow-il.readme.io/reference/server-response)
+For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://developers.grow.business/reference/server-response)

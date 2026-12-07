@@ -37,7 +37,7 @@ Grow Payment Pages provide multiple page codes and setup options, making it easi
 
 ● Ensures flexibility in payment options and customization.
 
-● Click here ([Link here](https://grow-il.readme.io/reference/implement-code-on-client-side))for a guide on implementing the SDK.
+● Click here ([Link here](https://developers.grow.business/reference/implement-code-on-client-side))for a guide on implementing the SDK.
 
 ![](https://files.readme.io/9e2b7a79d6c41b83b641b7ff8a42b15d40a0819684de84f6d78d358e6b8c4746-Growin_new1.png)
 

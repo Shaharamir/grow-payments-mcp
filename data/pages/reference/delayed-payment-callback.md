@@ -13,7 +13,7 @@ source_url: https://developers.grow.business/reference/delayed-payment-callback
 An HTTPS callback will be sent to your server to notify the completion of the transaction.  
 The method takes in parameters as an HTTP POST, the same way as you would send the data to the CreatePaymentProcess method and NOT as JSON.
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-5)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-10)  API request.
 
 JSON
 

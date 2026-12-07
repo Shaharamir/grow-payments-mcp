@@ -72,7 +72,7 @@ source_url: https://developers.grow.business/docs/3ds
 >
 > ● API Control: Through our API, businesses have the flexibility to control the activation or deactivation of the 3DS service based on their specific needs.
 
-For more detailed information and to explore the capabilities of 3DS through our API, please refer to our documentation [here](https://grow-il.readme.io/reference/3ds-1). Elevate your payment security and ensure a safer online transaction experience for your customers with 3D Secure.
+For more detailed information and to explore the capabilities of 3DS through our API, please refer to our documentation [here](https://developers.grow.business/reference/3ds-1). Elevate your payment security and ensure a safer online transaction experience for your customers with 3D Secure.
 
 ================================================================================
 
@@ -528,7 +528,7 @@ Updates for recurring payment attempts and failures are sent through Grow webhoo
 To receive these updates, add and configure a webhook in the Grow interface.
 
 For more information, see:  
-<https://grow-il.readme.io/docs/webhooks>
+<https://developers.grow.business/docs/webhooks>
 
 ================================================================================
 
@@ -546,7 +546,9 @@ source_url: https://developers.grow.business/docs/light-api
 
 Grow's Light API is a powerful tool designed to bring efficiency and versatility to your transactional processes. It provides a range of functionalities that cater to various payment scenarios, offering a seamless integration experience for diverse business environments.
 
-**Key Features:**1. Regular Transactions:
+**Key Features:**
+
+1. Regular Transactions:
 
 - Enable smooth and standard transactions, ensuring a hassle-free payment experience.
 
@@ -583,7 +585,7 @@ Grow's Light API is a powerful tool designed to bring efficiency and versatility
 
 **Seamless Integration, Diverse Applications:&#xA;**Whether you operate an online store, manage content through various systems, or run native applications, the Light API seamlessly adapts to your needs. Explore the possibilities and integrate Grow's Light API for a robust and efficient payment solution tailored to your business.
 
-For detailed API reference documentation, [click here.](https://grow-il.readme.io/reference/introduction)
+For detailed API reference documentation, [click here.](https://developers.grow.business/reference/introduction)
 
 ================================================================================
 
@@ -624,7 +626,7 @@ Watch the NFC Payment Process:
 The easy and safe payment process can be seen in the following video:
 
 API Integration for NFC Transactions:  
-For those seeking additional details on NFC transactions using the API, explore the possibilities through a unique phone-specific page code. [[Learn More ]](https://grow-il.readme.io/reference/nfc-1)
+For those seeking additional details on NFC transactions using the API, explore the possibilities through a unique phone-specific page code. [[Learn More ]](https://developers.grow.business/reference/nfc-1)
 
 > 📘
 >
@@ -1268,7 +1270,7 @@ Post-Purchase Activation:
 ### Managing Service Preferences:
 
 ● To tailor the service to your needs, when calling the api ,utilize the "cancel3DS=True" parameter to deactivate the service for specific transactions.  
-For more detailed information, [please click here.](https://grow-il.readme.io/docs/3ds)
+For more detailed information, [please click here.](https://developers.grow.business/docs/3ds)
 
 ![](https://files.readme.io/c156bdc-image.png)
 
@@ -1366,7 +1368,7 @@ Important Notes:
 ● It is a critical component of the overall process and must be performed for every successful transaction.  
 ● Do not send this request in the case of token transactions (created with createTransactionWithToken) or delayed transactions (J4J5), or for save token only scenarios.
 
-For a detailed example of the API request, please see the API Request Example [Approve Transaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-4).
+For a detailed example of the API request, please see the API Request Example [Approve Transaction](https://developers.grow.business/reference/approve-transaction-4).
 
 ================================================================================
 
@@ -1422,7 +1424,7 @@ Each payment type may have a different PageCode. For example:
 - Bit payments may use a different PageCode.
 - Additional payment flows may have their own dedicated PageCodes.
 
-For more information about payment pages and PageCode options, please refer to the [Payment Page documentation](https://grow-il.readme.io/reference/payment-page)
+For more information about payment pages and PageCode options, please refer to the [Payment Page documentation](https://developers.grow.business/reference/payment-page)
 
 ![](https://files.readme.io/c41fcac-image.png)
 
@@ -2007,9 +2009,9 @@ Real-time events keep the payment status clear from start to success, failure, c
 >
 > ### NOTE:
 >
-> 1. The SDK must be used together with the server-side [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1**)  method,  
+> 1. The SDK must be used together with the server-side [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  method,  
 >    configured with a **pageCode** that is set to Wallet SDK mode.
-> 2. The wallet session becomes valid as soon as you call the backend [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1) API.  
+> 2. The wallet session becomes valid as soon as you call the backend [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1) API.  
 >    To avoid timeouts during checkout, make this call only immediately before rendering the wallet.
 > 3. All scripts must be embedded on the frontend of the checkout page.
 
@@ -2077,10 +2079,10 @@ onSuccess events:
 
 **Note:** The init method can also be used to update the entire SDK configuration. However, this will reset all previously registered events and replace them with the new ones provided.
 
-3. Once the user clicks the checkout button (or any other payment trigger), call [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  on your server.  
+3. Once the user clicks the checkout button (or any other payment trigger), call [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  on your server.  
    You’ll receive an **authCode**, which you can pass into **renderPaymentOptions** to display the wallet.
 
-Below is a sample response returned by [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  when called with the wallet-specific **pageCode**.  
+Below is a sample response returned by [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  when called with the wallet-specific **pageCode**.  
 As shown, the response contains an **authCode** that is required to open the wallet.
 
 JSON
@@ -2097,7 +2099,7 @@ JSON
 }
 ```
 
-Here’s how you can use the **authCode** from [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  to render the wallet:
+Here’s how you can use the **authCode** from [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  to render the wallet:
 
 JavaScript
 
@@ -2143,7 +2145,7 @@ Its design automatically adapts to any integration, eliminating the need for man
 
 ## API Endpoint Description
 
-When using the Wallet flow, you call the [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  endpoint with a dedicated pageCode.  
+When using the Wallet flow, you call the [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  endpoint with a dedicated pageCode.  
 Unlike a standard payment process that returns a redirect URL, this call returns an **authCode**.  
 The **authCode** is then used to launch the Wallet payment form and initiate the transaction.
 
@@ -2156,7 +2158,7 @@ pageCode – A wallet-specific identifier provided during the integration phase.
 ## Technical Notes
 
 - The authCode generated by this API is valid for 4 minutes. Once the payment form is opened within this timeframe, the form itself remains active for an additional 9 minutes to complete the payment.
-- The transaction will be processed even if the [Approve Transaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction) request is not executed or fails.
+- The transaction will be processed even if the [Approve Transaction](https://developers.grow.business/reference/approve-transaction) request is not executed or fails.
 - Due to URL length limitations in browsers (max 2000 characters), some cField might not be available on the client-side Thank You page.
 
 However, all fields will be available in server-side response.
@@ -2249,7 +2251,7 @@ Businesses can reduce manual entry at the counter and keep the payment amount, o
 
 Unlike standard online payment flows, this setup focuses on in-person card-present payments, including credit card tap payments and digital wallets.
 
-The transaction is sent by calling [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess) and passing a dedicated pageCode together with the deviceKey of the device that should receive the transaction.
+The transaction is sent by calling [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) and passing a dedicated pageCode together with the deviceKey of the device that should receive the transaction.
 
 After the call, a url is returned.  
 Opening this url sends the transaction to the target device so the payment can continue there.
@@ -2301,7 +2303,7 @@ This step must be completed **before** opening the link.
 
 ### 2. Send the createPaymentProcess Request
 
-Send a [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess) request with:
+Send a [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) request with:
 
 - A dedicated pageCode
 - The deviceKey of the selected target device
@@ -2317,11 +2319,11 @@ Once the transaction has been sent to the device, the payment can be completed d
 
 ### 5. Receive the Server Update
 
-At the end of the process, a [server update](https://grow-il.readme.io/reference/server-response) will be sent to confirm that the transaction has been completed.
+At the end of the process, a [server update](https://developers.grow.business/reference/server-response) will be sent to confirm that the transaction has been completed.
 
 ### 6. Call Approve
 
-After receiving the server update, call [Approve](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-4) to confirm that the update was received.
+After receiving the server update, call [Approve](https://developers.grow.business/reference/approve-transaction-4) to confirm that the update was received.
 
 Important Notes
 
@@ -2445,11 +2447,11 @@ source_url: https://developers.grow.business/reference/invoice-server-response
 
 ## **Invoice Callback**
 
-When using the [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess) API, you can provide the optional parameter invoiceNotifyUrl.
+When using the [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) API, you can provide the optional parameter invoiceNotifyUrl.
 
 This parameter defines a server callback URL that will be triggered once an invoice is successfully generated for the corresponding transaction.
 
-To enable invoice notifications, include the invoiceNotifyUrl parameter in your [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess) request.  
+To enable invoice notifications, include the invoiceNotifyUrl parameter in your [createPaymentProcess](https://developers.grow.business/reference/create-payment-process) request.  
 Once the invoice is generated, Grow will send a server-to-server POST request to the URL you provided.
 
 **Example – Invoice Callback**:
@@ -2467,7 +2469,7 @@ JSON
 ]
 ```
 
-For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://grow-il.readme.io/reference/server-response)
+For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://developers.grow.business/reference/server-response)
 
 ================================================================================
 
@@ -2929,11 +2931,11 @@ The flow:
 # Important Notes
 
 1. The URL will be valid for 10 min.
-2. The transaction will be processed even if the [Approve Transaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction) request is not executed or fails.
+2. The transaction will be processed even if the [Approve Transaction](https://developers.grow.business/reference/approve-transaction) request is not executed or fails.
 3. Due to URL length restrictions in the browser, restricted to 2000 characters, it is possible that not all Optional fields would return on requesting the Thank You page. ( On a request made to the server all fields will return).
 4. The successUrl and the optional fields must contain valid characters. In case you are interested in sending different parameters, it is recommended that you would use encryption of base64 or a similar one to it.
 5. In case of using Post Message, the successUrl and cancelUrl are not required.
-6. In case of using iFrame, please see iFrame section. [iframe info](https://grow-il.readme.io/reference/iframe-vs-redirect)
+6. In case of using iFrame, please see iFrame section. [iframe info](https://developers.grow.business/reference/iframe-vs-redirect)
 7. To receive the invoice via webhook, set the invoiceNotifyUrl parameter with your endpoint.
 8. The successUrl and cancelUrl must point to external URLs. localhost is not allowed.
 9. When using an iFrame, ensure that the URL uses HTTPS rather than HTTP.
@@ -2973,10 +2975,10 @@ The page supports rich customization, including logo, background color, button c
 Beyond design, it also supports dynamic products and custom fields, making each payment request fit the business need
 
 **Effortless Dynamic Payment Requests with Grow**  
-Easily initiate dynamic payment requests using the [createPaymentLink](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentlink)  API call. This feature enables you to send secure payment links to your customers via SMS or email, allowing them to complete payments using various supported methods, including Apple Pay, Google Pay, Bit, bank transfer, and more.
+Easily initiate dynamic payment requests using the [createPaymentLink](https://developers.grow.business/reference/create-payment-link)  API call. This feature enables you to send secure payment links to your customers via SMS or email, allowing them to complete payments using various supported methods, including Apple Pay, Google Pay, Bit, bank transfer, and more.
 
 **How It Works:**  
-● Use the [createPaymentLink](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentlink)  API to generate a unique payment link for each customer.  
+● Use the [createPaymentLink](https://developers.grow.business/reference/create-payment-link)  API to generate a unique payment link for each customer.  
 ● The customer receives the link via SMS or email.  
 ● By clicking the link, the customer is directed to a secure payment page where they can complete the transaction using their preferred payment method.  
 Available payment methods include Apple Pay, Google Pay, Bit, bank transfer, and others.  
@@ -3097,7 +3099,7 @@ Grow Payment Pages provide multiple page codes and setup options, making it easi
 
 ● Ensures flexibility in payment options and customization.
 
-● Click here ([Link here](https://grow-il.readme.io/reference/implement-code-on-client-side))for a guide on implementing the SDK.
+● Click here ([Link here](https://developers.grow.business/reference/implement-code-on-client-side))for a guide on implementing the SDK.
 
 ![](https://files.readme.io/9e2b7a79d6c41b83b641b7ff8a42b15d40a0819684de84f6d78d358e6b8c4746-Growin_new1.png)
 
@@ -3312,20 +3314,20 @@ Together, these options allow businesses to manage token-based charges, full or 
 - Enables consistent and recurring monthly charges without manual processing.
 - Allows modification of recurring payments, including changes to sum, customer details, payment date, change credit card and more.
 
-Details about [Billing](https://grow-il.readme.io/reference/overview-1)
+Details about [Billing](https://developers.grow.business/reference/recurring-payment-overview)
 
 # Tokens
 
 - Manage customer charges independently by saving and using tokens.
 - Allows additional charges without customer action.
 
-Details about [Tokens](https://grow-il.readme.io/reference/overview-4)
+Details about [Tokens](https://developers.grow.business/reference/token-transactions-overview)
 
 # Refunds
 
 - Allows refunding for the full or partial sum after successful credit card testing in the live environment.
 
-Details about [Refunds](https://grow-il.readme.io/reference/overview-3)
+Details about [Refunds](https://developers.grow.business/reference/refund-overview)
 
 Note -refunds can also be processed through the[back office system](https://meshulam.co.il/business/login).
 
@@ -3334,7 +3336,7 @@ Note -refunds can also be processed through the[back office system](https://mesh
 - Provides flexibility for businesses, suitable for billing products/services where the final sum can change until the card is charged or until the transaction concludes.
 - Ideal for products with variable weight or where the total cost is determined at the end of service/product delivery.
 
-Details about  [J4J5](https://grow-il.readme.io/reference/overview-2)
+Details about  [J4J5](https://developers.grow.business/reference/delayed-payment-overview)
 
 Explore the detailed information for each payment type by following the provided links.
 
@@ -3730,7 +3732,7 @@ When deciding between Billing and Tokens for managing recurring payments, it's e
 ● Editing or canceling recurring payments is done through the Edit Direct Debit. feature.  
 ● Intended for continuous payments like monthly fees.  
 ● Recurring payments are processed once a month.  
-● Receive [webhooks](https://grow-il.readme.io/docs/overview-7) for each payment or recurring payment failure.
+● Receive [webhooks](https://developers.grow.business/docs/webhooks) for each payment or recurring payment failure.
 
 ### **Tokens:**
 
@@ -4640,7 +4642,7 @@ Server url for testing : )[[https://sandbox.meshulam.co.il/api/light/server/1.0/
 
   
 
-For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://grow-il.readme.io/reference/server-response)
+For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://developers.grow.business/reference/server-response)
 
 ================================================================================
 
@@ -4656,11 +4658,11 @@ source_url: https://developers.grow.business/reference/token-server-response
 
 Updating the server with the transaction's status and details would be performed by an HTTPS API method that you will be providing us when calling to create a payment process, in the ***notifyUrl*** param.
 
-This URL is an endpoint in your site, which Grow's server will call to update you about the transaction. When received this call (you could save data to DB etc. and then) you should call [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-1).
+This URL is an endpoint in your site, which Grow's server will call to update you about the transaction. When received this call (you could save data to DB etc. and then) you should call [ApproveTransaction](https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1).
 
-The method takes in parameters as an **HTTP POST**, the same way as you would send the data to the [CreatePaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1) method and ***NOT as JSON***.
+The method takes in parameters as an **HTTP POST**, the same way as you would send the data to the [CreatePaymentProcess](https://developers.grow.business/reference/create-payment-process-1) method and ***NOT as JSON***.
 
-**Please note:** *The payment will go through even if you did not[Approve Transaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction).*
+**Please note:** *The payment will go through even if you did not[Approve Transaction](https://developers.grow.business/reference/approve-transaction).*
 
 JSON
 
@@ -4740,7 +4742,7 @@ source_url: https://developers.grow.business/reference/delayed-payment-callback
 An HTTPS callback will be sent to your server to notify the completion of the transaction.  
 The method takes in parameters as an HTTP POST, the same way as you would send the data to the CreatePaymentProcess method and NOT as JSON.
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-5)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-10)  API request.
 
 JSON
 
@@ -4806,12 +4808,12 @@ source_url: https://developers.grow.business/reference/server-to-server-callback
 An HTTPS callback will be sent to your server to notify the completion of the transaction.  
 The method takes in parameters as an HTTP POST, the same way as you would send the data to the CreatePaymentProcess method and NOT as JSON.
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentProcess](https://developers.grow.business/reference/create-payment-process)  API request.
 
-Upon receiving the update, you are required to execute the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction)  API call.  
+Upon receiving the update, you are required to execute the [ApproveTransaction](https://developers.grow.business/reference/approve-transaction)  API call.  
 This call serves as an acknowledgment that your system has received the server notification and is aware of the transaction status.
 
-**Please note:** The transaction will be processed even if the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction)  request is not executed or fails.
+**Please note:** The transaction will be processed even if the [ApproveTransaction](https://developers.grow.business/reference/approve-transaction)  request is not executed or fails.
 
 JSON
 
@@ -4887,7 +4889,7 @@ source_url: https://developers.grow.business/reference/recurring-payment-callbac
 An HTTPS callback will be sent to your server to notify the completion of the transaction.  
 The method takes in parameters as an HTTP POST, the same way as you would send the data to the CreatePaymentProcess method and NOT as JSON
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-3)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentProcess](https://developers.grow.business/reference/create-payment-process-3)  API request.
 
 Upon receiving the update, you are required to execute the ApproveTransaction API call.  
 This call serves as an acknowledgment that your system has received the server notification and is aware of the transaction status.
@@ -4971,12 +4973,12 @@ source_url: https://developers.grow.business/reference/server-response
 An HTTPS callback will be sent to your server to notify the completion of the transaction.  
 The method takes in parameters as an HTTP POST, the same way as you would send the data to the CreatePaymentProcess method and NOT as JSON
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentProcess](https://developers.grow.business/reference/create-payment-process)  API request.
 
-Upon receiving the update, you are required to execute the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction)  API call.  
+Upon receiving the update, you are required to execute the [ApproveTransaction](https://developers.grow.business/reference/approve-transaction)  API call.  
 This call serves as an acknowledgment that your system has received the server notification and is aware of the transaction status.
 
-**Please note:** The transaction will be processed even if the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction)  request is not executed or fails.
+**Please note:** The transaction will be processed even if the [ApproveTransaction](https://developers.grow.business/reference/approve-transaction)  request is not executed or fails.
 
 Text
 
@@ -5046,12 +5048,12 @@ source_url: https://developers.grow.business/reference/payment-request-callback
 
 An HTTPS callback will be sent to your server to notify the completion of the transaction.
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentLink](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentlink)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentLink](https://developers.grow.business/reference/create-payment-link)  API request.
 
-Upon receiving the update, you are required to execute the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-1)  API call.  
+Upon receiving the update, you are required to execute the [ApproveTransaction](https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1)  API call.  
 This call serves as an acknowledgment that your system has received the server notification and is aware of the transaction status.
 
-**Please note:** The transaction will be processed even if the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-1)  request is not executed or fails.
+**Please note:** The transaction will be processed even if the [ApproveTransaction](https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1)  request is not executed or fails.
 
   
 
@@ -5178,9 +5180,9 @@ Discover various payment options with Grow Payment Solutions:
 
 ## Credit Card regular payments
 
-- [Supports J5J4](https://grow-il.readme.io/reference/overview-2).
-- [Tokenization is available](https://grow-il.readme.io/reference/token).
-- [3DS authentication is possible](https://grow-il.readme.io/reference/3ds-1).
+- [Supports J5J4](https://developers.grow.business/reference/delayed-payment-overview).
+- [Tokenization is available](https://developers.grow.business/reference/token).
+- [3DS authentication is possible](https://developers.grow.business/reference/3ds-1).
 - Typically, the transaction limit for credit card payments is up to 20,000 NIS for a single transaction and 40,000 NIS for instalment transactions, subject to each business's commercial terms .
 
 ## Bit
@@ -5188,13 +5190,13 @@ Discover various payment options with Grow Payment Solutions:
 - No tokenization available for Bit transactions
 - Limited to single regular payments; multiple payments and direct debit are not allowed.
 - Maximum transaction amount is 5,000 NIS.
-- [Supports J5J4](https://grow-il.readme.io/reference/overview-2)
+- [Supports J5J4](https://developers.grow.business/reference/delayed-payment-overview)
 - There is no testing environment for testing BIt You can test this only in Live environment.
 
 ## Google Pay
 
 - No tokenization via Google Pay.
-- [Supports J5J4](https://grow-il.readme.io/reference/overview-2)
+- [Supports J5J4](https://developers.grow.business/reference/delayed-payment-overview)
 - There is no testing environment for testing Google Pay. You can test this only in Live environment.
 - The GooglePay payment must be displayed in the Chrome browser on Android only.
 
@@ -5203,9 +5205,9 @@ Discover various payment options with Grow Payment Solutions:
 ***Important***:
 
 - There is no testing environment for testing Apple pay. You can test this only in Live environment.
-- Apple Pay should be opened in Safari browser in a new tab (not in an IFrame). [Domain approval](https://grow-il.readme.io/reference/sdk-apple) is required if opened in an IFrame.
+- Apple Pay should be opened in Safari browser in a new tab (not in an IFrame). [Domain approval](https://developers.grow.business/reference/sdk-apple) is required if opened in an IFrame.
 - No tokenization via Apple Pay.
-- [Supports J5J4](https://grow-il.readme.io/reference/overview-2)
+- [Supports J5J4](https://developers.grow.business/reference/delayed-payment-overview)
 
 Please note specific considerations for each payment method. Testing environments may vary, and it's crucial to adhere to the specified conditions for each payment option.
 
@@ -5379,7 +5381,7 @@ This section is for the companies or systems who wish to manage their own billin
 
 ### you can make recurring payment with token , you have 3 options
 
-for more information about the different about manging the billing - [press here](https://grow-il.readme.io/reference/recurring-vs-token)
+for more information about the different about manging the billing - [press here](https://developers.grow.business/reference/recurring-vs-token)
 
 1+2- **Recurring payment that managed by Grow** -( if you have the primum service the recurring will be premium if don't it will be regular)
 
@@ -5423,7 +5425,7 @@ JSON
 | [message] => חסימת מערכת | [id] =>453 | סופי |
 | [message] =>חברת האשראי חסמה את הכרטיס, נא לפנות ללקוח לבדיקה | [id] =>452 | סופי |
 
-[Try it yourself](https://grow-il.readme.io/reference/overview-4)
+[Try it yourself](https://developers.grow.business/reference/token-transactions-overview)
 
 ● For advanced recurring payment services (premium), request specific permissions from Grow.  
 ● For detailed error codes and handling, refer to the optional error details. Experience the convenience and control of seamless transactions with Grow's token management, ensuring secure and efficient recurring payments.
@@ -5550,7 +5552,7 @@ WqnMS3npu9IOxLc2lRfz8Ny9teEN87AACzSUma80
 
 ## Apple Pay
 
-If your website supports Apple Pay, the live domain must be approved according to [the Apple Pay domain verification instructions.](https://grow-il.readme.io/update/reference/sdk-apple)
+If your website supports Apple Pay, the live domain must be approved according to [the Apple Pay domain verification instructions.](https://developers.grow.business/reference/sdk-apple)
 
 Make sure to complete the Apple Pay setup for the Production domain, even if the Sandbox domain was already configured.
 

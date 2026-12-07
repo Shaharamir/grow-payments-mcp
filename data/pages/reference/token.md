@@ -86,7 +86,7 @@ This section is for the companies or systems who wish to manage their own billin
 
 ### you can make recurring payment with token , you have 3 options
 
-for more information about the different about manging the billing - [press here](https://grow-il.readme.io/reference/recurring-vs-token)
+for more information about the different about manging the billing - [press here](https://developers.grow.business/reference/recurring-vs-token)
 
 1+2- **Recurring payment that managed by Grow** -( if you have the primum service the recurring will be premium if don't it will be regular)
 
@@ -130,7 +130,7 @@ JSON
 | [message] => חסימת מערכת | [id] =>453 | סופי |
 | [message] =>חברת האשראי חסמה את הכרטיס, נא לפנות ללקוח לבדיקה | [id] =>452 | סופי |
 
-[Try it yourself](https://grow-il.readme.io/reference/overview-4)
+[Try it yourself](https://developers.grow.business/reference/token-transactions-overview)
 
 ● For advanced recurring payment services (premium), request specific permissions from Grow.  
 ● For detailed error codes and handling, refer to the optional error details. Experience the convenience and control of seamless transactions with Grow's token management, ensuring secure and efficient recurring payments.

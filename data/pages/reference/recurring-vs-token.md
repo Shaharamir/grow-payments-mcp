@@ -28,7 +28,7 @@ When deciding between Billing and Tokens for managing recurring payments, it's e
 ● Editing or canceling recurring payments is done through the Edit Direct Debit. feature.  
 ● Intended for continuous payments like monthly fees.  
 ● Recurring payments are processed once a month.  
-● Receive [webhooks](https://grow-il.readme.io/docs/overview-7) for each payment or recurring payment failure.
+● Receive [webhooks](https://developers.grow.business/docs/webhooks) for each payment or recurring payment failure.
 
 ### **Tokens:**
 

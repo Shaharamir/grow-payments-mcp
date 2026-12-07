@@ -12,12 +12,12 @@ source_url: https://developers.grow.business/reference/payment-request-callback
 
 An HTTPS callback will be sent to your server to notify the completion of the transaction.
 
-The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentLink](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentlink)  API request.
+The callback will be made to the endpoint URL specified in the **notifyUrl** parameter of the [CreatePaymentLink](https://developers.grow.business/reference/create-payment-link)  API request.
 
-Upon receiving the update, you are required to execute the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-1)  API call.  
+Upon receiving the update, you are required to execute the [ApproveTransaction](https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1)  API call.  
 This call serves as an acknowledgment that your system has received the server notification and is aware of the transaction status.
 
-**Please note:** The transaction will be processed even if the [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-1)  request is not executed or fails.
+**Please note:** The transaction will be processed even if the [ApproveTransaction](https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1)  request is not executed or fails.
 
   
 

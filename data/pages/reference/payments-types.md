@@ -40,20 +40,20 @@ Together, these options allow businesses to manage token-based charges, full or 
 - Enables consistent and recurring monthly charges without manual processing.
 - Allows modification of recurring payments, including changes to sum, customer details, payment date, change credit card and more.
 
-Details about [Billing](https://grow-il.readme.io/reference/overview-1)
+Details about [Billing](https://developers.grow.business/reference/recurring-payment-overview)
 
 # Tokens
 
 - Manage customer charges independently by saving and using tokens.
 - Allows additional charges without customer action.
 
-Details about [Tokens](https://grow-il.readme.io/reference/overview-4)
+Details about [Tokens](https://developers.grow.business/reference/token-transactions-overview)
 
 # Refunds
 
 - Allows refunding for the full or partial sum after successful credit card testing in the live environment.
 
-Details about [Refunds](https://grow-il.readme.io/reference/overview-3)
+Details about [Refunds](https://developers.grow.business/reference/refund-overview)
 
 Note -refunds can also be processed through the[back office system](https://meshulam.co.il/business/login).
 
@@ -62,6 +62,6 @@ Note -refunds can also be processed through the[back office system](https://mesh
 - Provides flexibility for businesses, suitable for billing products/services where the final sum can change until the card is charged or until the transaction concludes.
 - Ideal for products with variable weight or where the total cost is determined at the end of service/product delivery.
 
-Details about  [J4J5](https://grow-il.readme.io/reference/overview-2)
+Details about  [J4J5](https://developers.grow.business/reference/delayed-payment-overview)
 
 Explore the detailed information for each payment type by following the provided links.

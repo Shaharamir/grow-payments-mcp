@@ -27,4 +27,4 @@ Important Notes:
 ● It is a critical component of the overall process and must be performed for every successful transaction.  
 ● Do not send this request in the case of token transactions (created with createTransactionWithToken) or delayed transactions (J4J5), or for save token only scenarios.
 
-For a detailed example of the API request, please see the API Request Example [Approve Transaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-4).
+For a detailed example of the API request, please see the API Request Example [Approve Transaction](https://developers.grow.business/reference/approve-transaction-4).

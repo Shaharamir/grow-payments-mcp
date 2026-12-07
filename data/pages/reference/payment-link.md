@@ -18,10 +18,10 @@ The page supports rich customization, including logo, background color, button c
 Beyond design, it also supports dynamic products and custom fields, making each payment request fit the business need
 
 **Effortless Dynamic Payment Requests with Grow**  
-Easily initiate dynamic payment requests using the [createPaymentLink](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentlink)  API call. This feature enables you to send secure payment links to your customers via SMS or email, allowing them to complete payments using various supported methods, including Apple Pay, Google Pay, Bit, bank transfer, and more.
+Easily initiate dynamic payment requests using the [createPaymentLink](https://developers.grow.business/reference/create-payment-link)  API call. This feature enables you to send secure payment links to your customers via SMS or email, allowing them to complete payments using various supported methods, including Apple Pay, Google Pay, Bit, bank transfer, and more.
 
 **How It Works:**  
-● Use the [createPaymentLink](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentlink)  API to generate a unique payment link for each customer.  
+● Use the [createPaymentLink](https://developers.grow.business/reference/create-payment-link)  API to generate a unique payment link for each customer.  
 ● The customer receives the link via SMS or email.  
 ● By clicking the link, the customer is directed to a secure payment page where they can complete the transaction using their preferred payment method.  
 Available payment methods include Apple Pay, Google Pay, Bit, bank transfer, and others.  

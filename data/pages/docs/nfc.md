@@ -35,7 +35,7 @@ Watch the NFC Payment Process:
 The easy and safe payment process can be seen in the following video:
 
 API Integration for NFC Transactions:  
-For those seeking additional details on NFC transactions using the API, explore the possibilities through a unique phone-specific page code. [[Learn More ]](https://grow-il.readme.io/reference/nfc-1)
+For those seeking additional details on NFC transactions using the API, explore the possibilities through a unique phone-specific page code. [[Learn More ]](https://developers.grow.business/reference/nfc-1)
 
 > 📘
 >

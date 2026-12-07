@@ -18,9 +18,9 @@ Real-time events keep the payment status clear from start to success, failure, c
 >
 > ### NOTE:
 >
-> 1. The SDK must be used together with the server-side [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1**)  method,  
+> 1. The SDK must be used together with the server-side [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  method,  
 >    configured with a **pageCode** that is set to Wallet SDK mode.
-> 2. The wallet session becomes valid as soon as you call the backend [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1) API.  
+> 2. The wallet session becomes valid as soon as you call the backend [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1) API.  
 >    To avoid timeouts during checkout, make this call only immediately before rendering the wallet.
 > 3. All scripts must be embedded on the frontend of the checkout page.
 
@@ -88,10 +88,10 @@ onSuccess events:
 
 **Note:** The init method can also be used to update the entire SDK configuration. However, this will reset all previously registered events and replace them with the new ones provided.
 
-3. Once the user clicks the checkout button (or any other payment trigger), call [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  on your server.  
+3. Once the user clicks the checkout button (or any other payment trigger), call [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  on your server.  
    You’ll receive an **authCode**, which you can pass into **renderPaymentOptions** to display the wallet.
 
-Below is a sample response returned by [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  when called with the wallet-specific **pageCode**.  
+Below is a sample response returned by [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  when called with the wallet-specific **pageCode**.  
 As shown, the response contains an **authCode** that is required to open the wallet.
 
 JSON
@@ -108,7 +108,7 @@ JSON
 }
 ```
 
-Here’s how you can use the **authCode** from [createPaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1)  to render the wallet:
+Here’s how you can use the **authCode** from [createPaymentProcess](https://developers.grow.business/reference/create-payment-process-1)  to render the wallet:
 
 JavaScript
 

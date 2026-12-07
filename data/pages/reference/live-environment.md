@@ -112,7 +112,7 @@ WqnMS3npu9IOxLc2lRfz8Ny9teEN87AACzSUma80
 
 ## Apple Pay
 
-If your website supports Apple Pay, the live domain must be approved according to [the Apple Pay domain verification instructions.](https://grow-il.readme.io/update/reference/sdk-apple)
+If your website supports Apple Pay, the live domain must be approved according to [the Apple Pay domain verification instructions.](https://developers.grow.business/reference/sdk-apple)
 
 Make sure to complete the Apple Pay setup for the Production domain, even if the Sandbox domain was already configured.
 

@@ -315,4 +315,4 @@ Updates for recurring payment attempts and failures are sent through Grow webhoo
 To receive these updates, add and configure a webhook in the Grow interface.
 
 For more information, see:  
-<https://grow-il.readme.io/docs/webhooks>
+<https://developers.grow.business/docs/webhooks>

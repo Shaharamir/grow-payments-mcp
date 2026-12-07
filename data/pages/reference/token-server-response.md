@@ -10,11 +10,11 @@ source_url: https://developers.grow.business/reference/token-server-response
 
 Updating the server with the transaction's status and details would be performed by an HTTPS API method that you will be providing us when calling to create a payment process, in the ***notifyUrl*** param.
 
-This URL is an endpoint in your site, which Grow's server will call to update you about the transaction. When received this call (you could save data to DB etc. and then) you should call [ApproveTransaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction-1).
+This URL is an endpoint in your site, which Grow's server will call to update you about the transaction. When received this call (you could save data to DB etc. and then) you should call [ApproveTransaction](https://developers.grow.business/reference/post_api-light-server-1-0-approvetransaction-1).
 
-The method takes in parameters as an **HTTP POST**, the same way as you would send the data to the [CreatePaymentProcess](https://grow-il.readme.io/reference/post_api-light-server-1-0-createpaymentprocess-1) method and ***NOT as JSON***.
+The method takes in parameters as an **HTTP POST**, the same way as you would send the data to the [CreatePaymentProcess](https://developers.grow.business/reference/create-payment-process-1) method and ***NOT as JSON***.
 
-**Please note:** *The payment will go through even if you did not[Approve Transaction](https://grow-il.readme.io/reference/post_api-light-server-1-0-approvetransaction).*
+**Please note:** *The payment will go through even if you did not[Approve Transaction](https://developers.grow.business/reference/approve-transaction).*
 
 JSON
 

@@ -50,7 +50,7 @@ Each payment type may have a different PageCode. For example:
 - Bit payments may use a different PageCode.
 - Additional payment flows may have their own dedicated PageCodes.
 
-For more information about payment pages and PageCode options, please refer to the [Payment Page documentation](https://grow-il.readme.io/reference/payment-page)
+For more information about payment pages and PageCode options, please refer to the [Payment Page documentation](https://developers.grow.business/reference/payment-page)
 
 ![](https://files.readme.io/c41fcac-image.png)
 
