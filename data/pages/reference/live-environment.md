@@ -50,13 +50,23 @@ Production identifiers may include:
 
 ---
 
-## Production Environment URL
+## Production Environment URLs
 
-When moving to Production, make sure to update the API base URL from the Sandbox environment to the Production environment.
+When moving from Sandbox to Production, make sure to update the API base URL according to the API method being used.
 
-Production Environment URL:
+**Create Payment Link (CreatePaymentLink)**
+
+Production Base URL:
+
+<https://api.grow.link/api/light/server/1.1>
+
+**All Other API Methods**
+
+Production Base URL:
 
 <https://secure.meshulam.co.il/api/light/server/1.0>
+
+**Important:** Make sure to use the appropriate base URL, as the domain and API version differ between CreatePaymentLink and all other API methods.
 
 ---
 
