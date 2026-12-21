@@ -109,3 +109,8 @@ JSON
 > - The commission is applied per transaction.
 > - This parameter should be used only by approved platforms that have a commercial commission setup with Grow.
 > - The use of this parameter is subject to the commercial agreement between the platform and Grow.
+
+## Related pages
+
+- [Introduction](https://developers.grow.business/reference/introduction)
+- [Authentication](https://developers.grow.business/reference/authentication)

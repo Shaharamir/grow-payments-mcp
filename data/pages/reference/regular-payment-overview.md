@@ -45,6 +45,13 @@ The flow:
 >
 > Only server-side requests are allowed. Any client-side (browser-based) requests will be blocked.
 
+## Steps in order
+
+1. [Regular Payment](https://developers.grow.business/reference/create-payment-process)
+2. [Response](https://developers.grow.business/reference/regular-payment-response)
+3. [Server-to-Server Callback](https://developers.grow.business/reference/server-response)
+4. [Approve Transaction](https://developers.grow.business/reference/approve-transaction-4)
+
 
 ## Images
 

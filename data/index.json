@@ -112,20 +112,6 @@
   "openapi": null
  },
  {
-  "slug": "sales-pages",
-  "title": "Static Payment Page",
-  "section": "docs",
-  "type": "basic",
-  "group": "Guides",
-  "url": "https://developers.grow.business/docs/sales-pages",
-  "path": "pages/docs/sales-pages.md",
-  "description": "Tailor-made Sales and Payment Pages for Effortless Transactions",
-  "is_endpoint": false,
-  "method": null,
-  "api_path": null,
-  "openapi": null
- },
- {
   "slug": "wordpress-plugin",
   "title": "Plugin WordPress",
   "section": "docs",

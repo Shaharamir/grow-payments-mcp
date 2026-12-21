@@ -54,6 +54,15 @@ Regular Transaction with Token Save:
 
 Choose the token transaction flow that aligns with your business strategy. Grow Systems ensures seamless and secure token handling for efficient transactions. For further assistance or details, contact our support team. Elevate your payment processes with Grow Systems.
 
+## Steps in order
+
+1. [Get Token Only](https://developers.grow.business/reference/create-payment-process-6)
+2. [Server response](https://developers.grow.business/reference/token-server-response)
+3. [Create payment &save token](https://developers.grow.business/reference/create-payment-process-9)
+4. [Create Transaction With Token](https://developers.grow.business/reference/create-transaction-with-token-4)
+5. [Response](https://developers.grow.business/reference/token-transactions-response)
+6. [getTokenTransactionsByExternalIdentifiers](https://developers.grow.business/reference/post_api-light-server-1-0-gettokentransactionsbyexternalidentifiers-1)
+
 
 ## Images
 

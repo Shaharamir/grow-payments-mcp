@@ -13,39 +13,7 @@ Our advanced and creative development capabilities ensure innovative and effecti
 
 Whether it's QR codes, billing systems, payment links, or any other cutting-edge payment technology, we provide unique and precise solutions tailored to your needs.
 
-**Our Services**
-
-# Static Payment Pages
-
-Customized static payment pages to streamline your payment processes.
-
-# Business Management Interface
-
-A user-friendly interface to manage and oversee your business operations efficiently.
-
-# API
-
-Powerful and flexible API solutions to integrate Grow's payment capabilities into your systems.
-
-# Webhook
-
-Seamless webhook integration for real-time updates and notifications.
-
-# Application
-
-User-friendly applications for a smooth payment experience.
-
-# NFC
-
-Cutting-edge Near Field Communication technology for convenient transactions.
-
-# POS devices
-
-Point of Sale devices to facilitate in-person transactions.
-
-# 3DS
-
-3DS Secure technology for enhanced transaction security.
+  
 
 ---
 

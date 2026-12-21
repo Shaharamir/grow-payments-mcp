@@ -91,39 +91,7 @@ Our advanced and creative development capabilities ensure innovative and effecti
 
 Whether it's QR codes, billing systems, payment links, or any other cutting-edge payment technology, we provide unique and precise solutions tailored to your needs.
 
-**Our Services**
-
-# Static Payment Pages
-
-Customized static payment pages to streamline your payment processes.
-
-# Business Management Interface
-
-A user-friendly interface to manage and oversee your business operations efficiently.
-
-# API
-
-Powerful and flexible API solutions to integrate Grow's payment capabilities into your systems.
-
-# Webhook
-
-Seamless webhook integration for real-time updates and notifications.
-
-# Application
-
-User-friendly applications for a smooth payment experience.
-
-# NFC
-
-Cutting-edge Near Field Communication technology for convenient transactions.
-
-# POS devices
-
-Point of Sale devices to facilitate in-person transactions.
-
-# 3DS
-
-3DS Secure technology for enhanced transaction security.
+  
 
 ---
 
@@ -771,58 +739,6 @@ Revolutionize Your Checkout Experience with the 3Q Mobile Terminal.
 ================================================================================
 
 ---
-title: "Static Payment Page"
-slug: sales-pages
-type: basic
-section: docs
-source_url: https://developers.grow.business/docs/sales-pages
----
-
-# Static Payment Page
-
-> Tailor-made Sales and Payment Pages for Effortless Transactions
-
-At Grow, we empower businesses with dynamic solutions tailored to their unique needs. Whether it's a product, service, or event, our Static Payment Pages offer a seamless way to set up sales and payment pages swiftly.
-
-**Varieties of Our Static Sales/Payment Pages:**  
-● Image and Text Sales Page:
-
-- Present your product or service with captivating images and informative text.
-
-● Text-Only Abbreviated Page:
-
-- A clean, text-based sales page for a quick and straightforward presentation.
-
-● Photo Billing Page:
-
-- Focus on visual appeal by showcasing photos without intricate product details.
-
-● Payment Collection Page:
-
-- Streamline the payment process with a dedicated collection page.
-
----
-
-## **Customization Options:**
-
-Tailor your sales pages with precision, defining key parameters to enhance user experience:
-
-- Product Imagery: Showcase your product or service through compelling visuals.
-- Business Logo: Display your brand identity prominently.
-- Product/Page Name: Clearly communicate the identity of the offering.
-- Product Description: Craft engaging and informative text about the product or service.
-- Pricing Structure: Specify product pricing based on quantity.
-- Purchase Limits: Control the quantity of products customers can buy at once.
-- Stock Information: Set a closing time for the page based on stock availability.
-- Discounts: Implement quantity or date-specific discounts.
-- Payment Options: Enable multiple payments or recurring payment facilities.
-
-Embed your sales page seamlessly on external websites using Redirect (not Iframe) for a cohesive user experience.  
-Grow brings sophistication to your sales and payment processes, ensuring a user-friendly and efficient transaction experience.
-
-================================================================================
-
----
 title: "Webhook Field Mapping"
 slug: webhook-field-mapping
 type: basic
@@ -1244,6 +1160,10 @@ JSON
   
 
 Achieve automation excellence with Grow's Webhooks, enhancing your control and management capabilities.
+
+## Related pages
+
+- [Webhook Field Mapping](https://developers.grow.business/docs/webhook-field-mapping)
 
 ================================================================================
 
@@ -2433,6 +2353,12 @@ Grow’s Light API was built to simplify development and accelerate implementati
 
 With comprehensive documentation and dedicated support, developers can integrate quickly and efficiently into any environment.
 
+## Related pages
+
+- [Authentication](https://developers.grow.business/reference/authentication)
+- [Testing Environment](https://developers.grow.business/reference/testing-environment)
+- [Payment Process](https://developers.grow.business/reference/the-process)
+
 ================================================================================
 
 ---
@@ -2610,6 +2536,14 @@ Products with variable weight (vegetables or meat), or products that the total c
 
 ![](https://files.readme.io/718e4292179c2b455a8effa984c191829e3156eff73302ff21eadefb23d46c70-J4J5_.png)
 
+## Steps in order
+
+1. [Delayed Payment J4J5](https://developers.grow.business/reference/create-payment-process-10)
+2. [Response](https://developers.grow.business/reference/delayed-payment-response)
+3. [Server-to-Server Callback](https://developers.grow.business/reference/delayed-payment-callback)
+4. [Settle Suspended Transaction](https://developers.grow.business/reference/settle-suspended-transaction)
+5. [Response](https://developers.grow.business/reference/delayed-payment-response-2)
+
 
 ## Images
 
@@ -2651,6 +2585,13 @@ In certain exceptional cases where you haven't received server updates or requir
 ○ Perform specific inquiries to verify the status of a transaction, such as confirmation, denial, success, etc.
 
 These inquiry methods are designed to address exceptional scenarios and provide additional transaction insights. Execute them judiciously and selectively based on the specific circumstances you encounter. If you have any concerns or need further assistance, don't hesitate to reach out for support.
+
+## Steps in order
+
+1. [Get Transaction Info](https://developers.grow.business/reference/get-transaction-info)
+2. [Response get transaction info](https://developers.grow.business/reference/response-get-transaction-info)
+3. [Get Payment Process Info](https://developers.grow.business/reference/get-payment-process-info)
+4. [Response get payment process info](https://developers.grow.business/reference/response-get-payment-info)
 
 ================================================================================
 
@@ -2696,6 +2637,15 @@ Grow Systems ensures a hassle-free billing experience, providing you with the fl
 ![](https://files.readme.io/2d64471-image.png)
 
 ![](https://files.readme.io/aa428c5af151fd11c00248d9759b59375a42cfedc7ac405a14234cdca29df9c5-_.png)
+
+## Steps in order
+
+1. [Recurring Payment](https://developers.grow.business/reference/create-payment-process-3)
+2. [Response](https://developers.grow.business/reference/recurring-payment-response)
+3. [Server-to-Server Callback](https://developers.grow.business/reference/recurring-payment-callback)
+4. [Approve Transaction](https://developers.grow.business/reference/approve-transaction-2)
+5. [Update Recurring Payment](https://developers.grow.business/reference/update-direct-debit)
+6. [Response](https://developers.grow.business/reference/recurring-payment-response-1)
 
 
 ## Images
@@ -2755,6 +2705,12 @@ Refund Limitations:
 
 Ensure a smooth and compliant refund process by adhering to these guidelines. If you have further inquiries or need assistance, feel free to explore our Backoffice system or reach out to our customer service team.
 
+## Steps in order
+
+1. [Refund Transaction](https://developers.grow.business/reference/refund-transaction)
+2. [Cancel Bit Transaction](https://developers.grow.business/reference/cancel-bit-transaction)
+3. [Response](https://developers.grow.business/reference/response)
+
 ================================================================================
 
 ---
@@ -2782,6 +2738,11 @@ Grow Systems ensures a hassle-free billing experience, providing you with the fl
 The flow is as following:
 
 ![](https://files.readme.io/5d19b61-IMG-20230927-WA0034.jpg)
+
+## Steps in order
+
+1. [Premium Recurring Payment Managed by Grow via Token](https://developers.grow.business/reference/create-transaction-with-token)
+2. [Response](https://developers.grow.business/reference/billing-premium-recurring-response)
 
 
 ## Images
@@ -2826,6 +2787,11 @@ Follow these steps to create a premium recurring payment order with a token:
 The flow is as following:
 
 ![](https://files.readme.io/a6518e3-IMG-20230927-WA0035.jpg)
+
+## Steps in order
+
+1. [First Payment -Premium Recurring By Token](https://developers.grow.business/reference/create-transaction-with-token-3)
+2. [Further Payment -Premium Recurring By Token](https://developers.grow.business/reference/create-transaction-with-token-1)
 
 
 ## Images
@@ -2890,6 +2856,15 @@ Regular Transaction with Token Save:
 
 Choose the token transaction flow that aligns with your business strategy. Grow Systems ensures seamless and secure token handling for efficient transactions. For further assistance or details, contact our support team. Elevate your payment processes with Grow Systems.
 
+## Steps in order
+
+1. [Get Token Only](https://developers.grow.business/reference/create-payment-process-6)
+2. [Server response](https://developers.grow.business/reference/token-server-response)
+3. [Create payment &save token](https://developers.grow.business/reference/create-payment-process-9)
+4. [Create Transaction With Token](https://developers.grow.business/reference/create-transaction-with-token-4)
+5. [Response](https://developers.grow.business/reference/token-transactions-response)
+6. [getTokenTransactionsByExternalIdentifiers](https://developers.grow.business/reference/post_api-light-server-1-0-gettokentransactionsbyexternalidentifiers-1)
+
 
 ## Images
 
@@ -2947,6 +2922,13 @@ The flow:
 >
 > Only server-side requests are allowed. Any client-side (browser-based) requests will be blocked.
 
+## Steps in order
+
+1. [Regular Payment](https://developers.grow.business/reference/create-payment-process)
+2. [Response](https://developers.grow.business/reference/regular-payment-response)
+3. [Server-to-Server Callback](https://developers.grow.business/reference/server-response)
+4. [Approve Transaction](https://developers.grow.business/reference/approve-transaction-4)
+
 
 ## Images
 
@@ -2985,6 +2967,16 @@ Available payment methods include Apple Pay, Google Pay, Bit, bank transfer, and
 ● Upon successful payment, your server receives a real-time notification via a webhook confirming the transaction status.
 
 ![](https://files.readme.io/22ddf0e08ec4234bcbc6ae7250e87efe29cff2df96f086e0c80d389e27336aac-_.png)
+
+## Steps in order
+
+1. [SetAccountDetails](https://developers.grow.business/reference/post_api-light-server-1-0-setaccountdetails-1)
+2. [Create Payment Link](https://developers.grow.business/reference/create-payment-link)
+3. [Response](https://developers.grow.business/reference/refund-overview-1)
+4. [Server-to-Server Callback](https://developers.grow.business/reference/payment-request-callback)
+5. [Approve Transaction](https://developers.grow.business/reference/approve-transaction-1)
+6. [Update Payment Link](https://developers.grow.business/reference/post_api-light-server-1-0-updatepaymentlink-1)
+7. [Get Payment Link Info](https://developers.grow.business/reference/get-payment-link-info)
 
 
 ## Images
@@ -3453,6 +3445,11 @@ JSON
 > - The commission is applied per transaction.
 > - This parameter should be used only by approved platforms that have a commercial commission setup with Grow.
 > - The use of this parameter is subject to the commercial agreement between the platform and Grow.
+
+## Related pages
+
+- [Introduction](https://developers.grow.business/reference/introduction)
+- [Authentication](https://developers.grow.business/reference/authentication)
 
 ================================================================================
 
@@ -4637,9 +4634,6 @@ The method takes in parameters as an HTTP POST, the same way as you would send t
   
   
   
-
-Server url for testing : )[[https://sandbox.meshulam.co.il/api/light/server/1.0/updateMyUrl/?url=](](https://sandbox.meshulam.co.il/api/light/server/1.0/updateMyUrl/?url=%5D()<https://sandbox.meshulam.co.il/api/light/server/1.0/updateMyUrl/?url=>
-
   
 
 For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://developers.grow.business/reference/server-response)

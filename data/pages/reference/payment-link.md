@@ -29,6 +29,16 @@ Available payment methods include Apple Pay, Google Pay, Bit, bank transfer, and
 
 ![](https://files.readme.io/22ddf0e08ec4234bcbc6ae7250e87efe29cff2df96f086e0c80d389e27336aac-_.png)
 
+## Steps in order
+
+1. [SetAccountDetails](https://developers.grow.business/reference/post_api-light-server-1-0-setaccountdetails-1)
+2. [Create Payment Link](https://developers.grow.business/reference/create-payment-link)
+3. [Response](https://developers.grow.business/reference/refund-overview-1)
+4. [Server-to-Server Callback](https://developers.grow.business/reference/payment-request-callback)
+5. [Approve Transaction](https://developers.grow.business/reference/approve-transaction-1)
+6. [Update Payment Link](https://developers.grow.business/reference/post_api-light-server-1-0-updatepaymentlink-1)
+7. [Get Payment Link Info](https://developers.grow.business/reference/get-payment-link-info)
+
 
 ## Images
 

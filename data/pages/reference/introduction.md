@@ -94,3 +94,9 @@ Grow’s Light API was built to simplify development and accelerate implementati
 - Straightforward authentication flow
 
 With comprehensive documentation and dedicated support, developers can integrate quickly and efficiently into any environment.
+
+## Related pages
+
+- [Authentication](https://developers.grow.business/reference/authentication)
+- [Testing Environment](https://developers.grow.business/reference/testing-environment)
+- [Payment Process](https://developers.grow.business/reference/the-process)

@@ -41,6 +41,15 @@ Grow Systems ensures a hassle-free billing experience, providing you with the fl
 
 ![](https://files.readme.io/aa428c5af151fd11c00248d9759b59375a42cfedc7ac405a14234cdca29df9c5-_.png)
 
+## Steps in order
+
+1. [Recurring Payment](https://developers.grow.business/reference/create-payment-process-3)
+2. [Response](https://developers.grow.business/reference/recurring-payment-response)
+3. [Server-to-Server Callback](https://developers.grow.business/reference/recurring-payment-callback)
+4. [Approve Transaction](https://developers.grow.business/reference/approve-transaction-2)
+5. [Update Recurring Payment](https://developers.grow.business/reference/update-direct-debit)
+6. [Response](https://developers.grow.business/reference/recurring-payment-response-1)
+
 
 ## Images
 

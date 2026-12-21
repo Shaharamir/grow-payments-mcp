@@ -79,9 +79,6 @@ The method takes in parameters as an HTTP POST, the same way as you would send t
   
   
   
-
-Server url for testing : )[[https://sandbox.meshulam.co.il/api/light/server/1.0/updateMyUrl/?url=](](https://sandbox.meshulam.co.il/api/light/server/1.0/updateMyUrl/?url=%5D()<https://sandbox.meshulam.co.il/api/light/server/1.0/updateMyUrl/?url=>
-
   
 
 For a detailed example of the API request, please see the API Request Example [Server-to-Server Callback](https://developers.grow.business/reference/server-response)

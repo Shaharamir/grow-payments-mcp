@@ -27,8 +27,6 @@ Source: https://grow-il.readme.io • Each link is a bundled Markdown file (path
   - source: https://developers.grow.business/docs/wordpress-plugin
 - [POS Device](pages/docs/pos-devices.md): Introducing the 3Q Mobile Terminal: Elevate Your Checkout Experience
   - source: https://developers.grow.business/docs/pos-devices
-- [Static Payment Page](pages/docs/sales-pages.md): Tailor-made Sales and Payment Pages for Effortless Transactions
-  - source: https://developers.grow.business/docs/sales-pages
 - [Webhook Field Mapping](pages/docs/webhook-field-mapping.md): This page lists the possible values of webhook fields and explains their meaning.
   - source: https://developers.grow.business/docs/webhook-field-mapping
 - [Webhooks](pages/docs/webhooks.md): Achieve automation excellence with Grow's Webhooks, enhancing your control and management capabilities.

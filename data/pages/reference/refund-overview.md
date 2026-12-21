@@ -47,3 +47,9 @@ Refund Limitations:
 ● For the third refund, please contact customer service.
 
 Ensure a smooth and compliant refund process by adhering to these guidelines. If you have further inquiries or need assistance, feel free to explore our Backoffice system or reach out to our customer service team.
+
+## Steps in order
+
+1. [Refund Transaction](https://developers.grow.business/reference/refund-transaction)
+2. [Cancel Bit Transaction](https://developers.grow.business/reference/cancel-bit-transaction)
+3. [Response](https://developers.grow.business/reference/response)

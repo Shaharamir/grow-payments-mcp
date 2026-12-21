@@ -35,6 +35,11 @@ The flow is as following:
 
 ![](https://files.readme.io/a6518e3-IMG-20230927-WA0035.jpg)
 
+## Steps in order
+
+1. [First Payment -Premium Recurring By Token](https://developers.grow.business/reference/create-transaction-with-token-3)
+2. [Further Payment -Premium Recurring By Token](https://developers.grow.business/reference/create-transaction-with-token-1)
+
 
 ## Images
 

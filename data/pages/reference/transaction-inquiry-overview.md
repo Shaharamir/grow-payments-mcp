@@ -32,3 +32,10 @@ In certain exceptional cases where you haven't received server updates or requir
 ○ Perform specific inquiries to verify the status of a transaction, such as confirmation, denial, success, etc.
 
 These inquiry methods are designed to address exceptional scenarios and provide additional transaction insights. Execute them judiciously and selectively based on the specific circumstances you encounter. If you have any concerns or need further assistance, don't hesitate to reach out for support.
+
+## Steps in order
+
+1. [Get Transaction Info](https://developers.grow.business/reference/get-transaction-info)
+2. [Response get transaction info](https://developers.grow.business/reference/response-get-transaction-info)
+3. [Get Payment Process Info](https://developers.grow.business/reference/get-payment-process-info)
+4. [Response get payment process info](https://developers.grow.business/reference/response-get-payment-info)

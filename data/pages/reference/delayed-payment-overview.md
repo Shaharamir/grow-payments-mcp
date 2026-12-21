@@ -57,6 +57,14 @@ Products with variable weight (vegetables or meat), or products that the total c
 
 ![](https://files.readme.io/718e4292179c2b455a8effa984c191829e3156eff73302ff21eadefb23d46c70-J4J5_.png)
 
+## Steps in order
+
+1. [Delayed Payment J4J5](https://developers.grow.business/reference/create-payment-process-10)
+2. [Response](https://developers.grow.business/reference/delayed-payment-response)
+3. [Server-to-Server Callback](https://developers.grow.business/reference/delayed-payment-callback)
+4. [Settle Suspended Transaction](https://developers.grow.business/reference/settle-suspended-transaction)
+5. [Response](https://developers.grow.business/reference/delayed-payment-response-2)
+
 
 ## Images
 
